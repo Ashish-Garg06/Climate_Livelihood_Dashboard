@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin data entry hub - HP Climate Digital Twin</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+  <div class="brand">HP CLIMATE<span>DIGITAL TWIN</span></div>
+  <nav class="nav"><a href="dashboard.html" class="">Dashboard</a><a href="map-heat.html" class="">Map</a><a href="admin-entry.html" class="active">Admin Entry</a><a href="volunteer-hub.html" class="">Volunteer</a><a href="verification-queue.html" class="">Verify</a><a href="survey-upload.html" class="">Survey</a><a href="vulnerability-index.html" class="">Vulnerability</a><a href="prediction.html" class="">Prediction</a><a href="reports.html" class="">Reports</a><a href="metadata.html" class="">Metadata</a><a href="audit-log.html" class="">Settings</a></nav>
+</aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="titles"><h1>Admin data entry hub</h1><p>Official daily entry by admin; can override volunteer data</p></div>
+      <div class="controls">
+        <div class="district-select">Himachal Pradesh</div>
+        <span class="role-badge role-admin">Admin</span>
+        <span class="topdate">12 Jun 2026</span>
+      </div>
+    </header>
+    <main class="content">
+<div class="grid cols-4"><div class="card"><h2>Weather Daily</h2>
+<p style="color:#8b9bac;font-size:.88rem;margin:-6px 0 16px;line-height:1.5">Rainfall, snowfall, max/min temp, warning</p>
+<a class="btn" href="form-weather.html">Add data</a></div><div class="card"><h2>Road Status</h2>
+<p style="color:#8b9bac;font-size:.88rem;margin:-6px 0 16px;line-height:1.5">Road closure, reason, duration, villages cut off</p>
+<a class="btn" href="form-road.html">Add data</a></div><div class="card"><h2>Disaster Event</h2>
+<p style="color:#8b9bac;font-size:.88rem;margin:-6px 0 16px;line-height:1.5">Landslide, cloudburst, flash flood, hailstorm</p>
+<a class="btn" href="form-disaster.html">Add data</a></div><div class="card"><h2>Market Price</h2>
+<p style="color:#8b9bac;font-size:.88rem;margin:-6px 0 16px;line-height:1.5">Mandi vs local shop price, arrival, stock-out</p>
+<a class="btn" href="form-market.html">Add data</a></div><div class="card"><h2>Crop Loss</h2>
+<p style="color:#8b9bac;font-size:.88rem;margin:-6px 0 16px;line-height:1.5">Crop affected, area, loss, stage</p>
+<a class="btn" href="form-crop.html">Add data</a></div><div class="card"><h2>Tourism Disruption</h2>
+<p style="color:#8b9bac;font-size:.88rem;margin:-6px 0 16px;line-height:1.5">Occupancy, booking cancellation, tourist flow</p>
+<a class="btn" href="form-tourism.html">Add data</a></div><div class="card"><h2>Power Water Comms</h2>
+<p style="color:#8b9bac;font-size:.88rem;margin:-6px 0 16px;line-height:1.5">Outage, supply disruption, internet/mobile issue</p>
+<a class="btn" href="form-power.html">Add data</a></div><div class="card"><h2>Relief Response</h2>
+<p style="color:#8b9bac;font-size:.88rem;margin:-6px 0 16px;line-height:1.5">Compensation, restoration, support status</p>
+<a class="btn" href="form-disaster.html">Add data</a></div></div>
+<div class="card mt"><p class="note">Admin entries are treated as official. If the same
+district-date-event exists from a volunteer, admin may choose: replace, merge, keep both, or mark
+volunteer record as duplicate.</p></div></main>
+    <div class="footerbar"><span>Visual system specification - all pages are image mockups</span><span>Page 15</span></div>
+  </div>
+</div>
+</body>
+</html>

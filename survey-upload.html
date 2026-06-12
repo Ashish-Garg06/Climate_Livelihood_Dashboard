@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Questionnaire CSV upload - HP Climate Digital Twin</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+  <div class="brand">HP CLIMATE<span>DIGITAL TWIN</span></div>
+  <nav class="nav"><a href="dashboard.html" class="">Dashboard</a><a href="map-heat.html" class="">Map</a><a href="admin-entry.html" class="">Admin Entry</a><a href="volunteer-hub.html" class="">Volunteer</a><a href="verification-queue.html" class="">Verify</a><a href="survey-upload.html" class="active">Survey</a><a href="vulnerability-index.html" class="">Vulnerability</a><a href="prediction.html" class="">Prediction</a><a href="reports.html" class="">Reports</a><a href="metadata.html" class="">Metadata</a><a href="audit-log.html" class="">Settings</a></nav>
+</aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="titles"><h1>Questionnaire CSV upload</h1><p>Part 2: import your survey dataset and connect it to dashboard indices</p></div>
+      <div class="controls">
+        <div class="district-select">Himachal Pradesh</div>
+        <span class="role-badge role-admin">Admin</span>
+        <span class="topdate">12 Jun 2026</span>
+      </div>
+    </header>
+    <main class="content">
+<div class="grid cols-2">
+ <div class="card"><h2 class="lg" style="font-size:1.5rem">Upload questionnaire CSV</h2>
+  <div class="field" style="margin-bottom:16px"><label>File *</label><input placeholder="Choose CSV/XLSX file"></div>
+  <div class="field" style="margin-bottom:16px"><label>Survey round *</label><input placeholder="Round 1 / baseline"></div>
+  <div class="field" style="margin-bottom:16px"><label>District column *</label><input placeholder="District"></div>
+  <div class="field" style="margin-bottom:22px"><label>Village column</label><input placeholder="Name of your Village"></div>
+  <button class="btn">Validate file</button>&nbsp;
+  <button class="btn green">Import survey</button>
+ </div>
+ <div class="card"><h2 class="lg" style="font-size:1.5rem">Column mapping</h2>
+  <table class="data">
+   <tr><th>Question column</th><th>Indicator</th></tr>
+   <tr><td>Climate changed</td><td class="dim">climate_perception_score</td></tr>
+   <tr><td>Income affected</td><td class="dim">income_livelihood_impact</td></tr>
+   <tr><td>Multiple income sources</td><td class="dim">livelihood_diversification</td></tr>
+   <tr><td>Govt support</td><td class="dim">govt_support_score</td></tr>
+   <tr><td>Migration members</td><td class="dim">migration_pressure</td></tr>
+   <tr><td>Occupation category</td><td class="dim">sector_group</td></tr>
+  </table>
+  <p class="note mt" style="font-size:.98rem">Survey indicators feed household stress, livelihood
+  sensitivity, adaptive capacity and government support gap in the vulnerability index.</p>
+ </div>
+</div></main>
+    <div class="footerbar"><span>Visual system specification - all pages are image mockups</span><span>Page 35</span></div>
+  </div>
+</div>
+</body>
+</html>

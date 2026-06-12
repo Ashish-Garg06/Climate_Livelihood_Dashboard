@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Volunteer form - Disaster event - HP Climate Digital Twin</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+  <div class="brand">HP CLIMATE<span>DIGITAL TWIN</span></div>
+  <nav class="nav"><a href="dashboard.html" class="">Dashboard</a><a href="map-heat.html" class="">Map</a><a href="admin-entry.html" class="">Admin Entry</a><a href="volunteer-hub.html" class="active">Volunteer</a><a href="verification-queue.html" class="">Verify</a><a href="survey-upload.html" class="">Survey</a><a href="vulnerability-index.html" class="">Vulnerability</a><a href="prediction.html" class="">Prediction</a><a href="reports.html" class="">Reports</a><a href="metadata.html" class="">Metadata</a><a href="audit-log.html" class="">Settings</a></nav>
+</aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="titles"><h1>Volunteer form - Disaster event</h1><p>Field report for sudden event</p></div>
+      <div class="controls">
+        <div class="district-select">Himachal Pradesh</div>
+        <span class="role-badge role-volunteer">Volunteer</span>
+        <span class="topdate">12 Jun 2026</span>
+      </div>
+    </header>
+    <main class="content"><div class="grid" style="grid-template-columns:1.55fr 1fr">
+ <div class="card"><h2 class="lg">Form fields</h2>
+   <div class="form-grid"><div class="field"><label>District *</label><input type="text" placeholder="Auto"></div><div class="field"><label>Village/location *</label><input type="text" placeholder="Enter location"></div><div class="field"><label>Event type *</label><input type="text" placeholder="Landslide"></div><div class="field"><label>Time observed *</label><input type="text" placeholder="12-06-2026 14:10"></div><div class="field"><label>People affected</label><input type="text" placeholder="Approx number"></div><div class="field"><label>Road/water/power affected</label><input type="text" placeholder="Select all"></div><div class="field"><label>Severity observed *</label><input type="text" placeholder="Low/Med/High"></div><div class="field"><label>Photo/video</label><input type="text" placeholder="Upload evidence"></div><div class="field"><label>GPS from phone *</label><input type="text" placeholder="Auto capture"></div><div class="field"><label>Urgent?</label><input type="text" placeholder="Yes/No"></div></div>
+ </div>
+ <div class="card form-side"><h2 class="lg">Validation and save</h2>
+   <div class="checks">
+<label><input type="checkbox" checked> District must match user role</label>
+<label><input type="checkbox" checked> Date cannot be future</label>
+<label><input type="checkbox" checked> GPS required for map layers</label>
+<label><input type="checkbox"> Evidence recommended</label>
+<label><input type="checkbox"> Pending if volunteer</label>
+<label><input type="checkbox"> Official if admin</label>
+</div>
+   <h3>Submission status</h3>
+   <div class="pills"><span class="pill blue">Admin official</span>
+   <span class="pill teal">Map-linked</span></div>
+   <div class="form-actions">
+     <button class="btn gray">Save draft</button>
+     <button class="btn green">Submit</button>
+   </div>
+   <p class="form-note">If marked urgent, it appears at top of verification queue.</p>
+ </div>
+</div></main>
+    <div class="footerbar"><span>Visual system specification - all pages are image mockups</span><span>Page 26</span></div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin override page - HP Climate Digital Twin</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+  <div class="brand">HP CLIMATE<span>DIGITAL TWIN</span></div>
+  <nav class="nav"><a href="dashboard.html" class="">Dashboard</a><a href="map-heat.html" class="">Map</a><a href="admin-entry.html" class="active">Admin Entry</a><a href="volunteer-hub.html" class="">Volunteer</a><a href="verification-queue.html" class="">Verify</a><a href="survey-upload.html" class="">Survey</a><a href="vulnerability-index.html" class="">Vulnerability</a><a href="prediction.html" class="">Prediction</a><a href="reports.html" class="">Reports</a><a href="metadata.html" class="">Metadata</a><a href="audit-log.html" class="">Settings</a></nav>
+</aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="titles"><h1>Admin override page</h1><p>Admin-entered data can override district volunteer data</p></div>
+      <div class="controls">
+        <div class="district-select">Himachal Pradesh</div>
+        <span class="role-badge role-admin">Admin</span>
+        <span class="topdate">12 Jun 2026</span>
+      </div>
+    </header>
+    <main class="content">
+<div class="card">
+ <h2 class="lg" style="color:var(--red);font-size:1.7rem">Override existing record</h2>
+ <div class="grid cols-2 mt">
+  <div class="compare" style="--c:#f97316;--bgc:#fff7ef"><h3>Volunteer/verified record</h3>
+   <div class="kv"><b>Rainfall</b><span>74 mm</span><b>Road status</b><span>Partially blocked</span>
+   <b>Severity</b><span>Medium</span><b>Source</b><span>Volunteer photo</span></div></div>
+  <div class="compare" style="--c:#2563eb;--bgc:#eef4ff"><h3>Admin official record</h3>
+   <div class="kv"><b>Rainfall</b><span>94 mm</span><b>Road status</b><span>Closed</span>
+   <b>Severity</b><span>High</span><b>Source</b><span>Admin/PWD note</span></div></div>
+ </div>
+ <div class="mt" style="display:grid;grid-template-columns:1fr auto auto auto;gap:12px;align-items:end">
+  <div class="field"><label>Reason for override *</label>
+   <input placeholder="Official confirmation received from department"></div>
+  <button class="btn red">Replace record</button>
+  <button class="btn orange">Merge record</button>
+  <button class="btn gray">Cancel</button>
+ </div>
+ <p class="note mt">Override action writes to Audit_Log and preserves original volunteer submission for
+ transparency. Dashboard uses the admin official record.</p>
+</div></main>
+    <div class="footerbar"><span>Visual system specification - all pages are image mockups</span><span>Page 31</span></div>
+  </div>
+</div>
+</body>
+</html>

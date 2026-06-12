@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin form - Road closure - HP Climate Digital Twin</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+  <div class="brand">HP CLIMATE<span>DIGITAL TWIN</span></div>
+  <nav class="nav"><a href="dashboard.html" class="">Dashboard</a><a href="map-heat.html" class="">Map</a><a href="admin-entry.html" class="active">Admin Entry</a><a href="volunteer-hub.html" class="">Volunteer</a><a href="verification-queue.html" class="">Verify</a><a href="survey-upload.html" class="">Survey</a><a href="vulnerability-index.html" class="">Vulnerability</a><a href="prediction.html" class="">Prediction</a><a href="reports.html" class="">Reports</a><a href="metadata.html" class="">Metadata</a><a href="audit-log.html" class="">Settings</a></nav>
+</aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="titles"><h1>Admin form - Road closure</h1><p>Roadblock entry; feeds road map and infrastructure score</p></div>
+      <div class="controls">
+        <div class="district-select">Himachal Pradesh</div>
+        <span class="role-badge role-admin">Admin</span>
+        <span class="topdate">12 Jun 2026</span>
+      </div>
+    </header>
+    <main class="content"><div class="grid" style="grid-template-columns:1.55fr 1fr">
+ <div class="card"><h2 class="lg">Form fields</h2>
+   <div class="form-grid"><div class="field"><label>District *</label><input type="text" placeholder="Mandi"></div><div class="field"><label>Road type *</label><input type="text" placeholder="NH / SH / Rural"></div><div class="field"><label>Road name/code *</label><input type="text" placeholder="NH-3 segment"></div><div class="field"><label>Location/GPS *</label><input type="text" placeholder="31.70, 76.93"></div><div class="field"><label>Closure start *</label><input type="text" placeholder="12-06-2026 08:10"></div><div class="field"><label>Closure end</label><input type="text" placeholder="Open / blank"></div><div class="field"><label>Reason *</label><input type="text" placeholder="Landslide"></div><div class="field"><label>Villages cut off</label><input type="text" placeholder="8"></div><div class="field"><label>Alternative route</label><input type="text" placeholder="No"></div><div class="field"><label>Evidence URL</label><input type="text" placeholder="Photo / PWD note"></div></div>
+ </div>
+ <div class="card form-side"><h2 class="lg">Validation and save</h2>
+   <div class="checks">
+<label><input type="checkbox" checked> District must match user role</label>
+<label><input type="checkbox" checked> Date cannot be future</label>
+<label><input type="checkbox" checked> GPS required for map layers</label>
+<label><input type="checkbox"> Evidence recommended</label>
+<label><input type="checkbox"> Pending if volunteer</label>
+<label><input type="checkbox"> Official if admin</label>
+</div>
+   <h3>Submission status</h3>
+   <div class="pills"><span class="pill blue">Admin official</span>
+   <span class="pill teal">Map-linked</span></div>
+   <div class="form-actions">
+     <button class="btn gray">Save draft</button>
+     <button class="btn ">Submit</button>
+   </div>
+   <p class="form-note">Admin can mark a road as reopened; closure duration recalculates and dashboard/map update automatically.</p>
+ </div>
+</div></main>
+    <div class="footerbar"><span>Visual system specification - all pages are image mockups</span><span>Page 17</span></div>
+  </div>
+</div>
+</body>
+</html>

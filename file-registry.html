@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>File-set and upload registry - HP Climate Digital Twin</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+  <div class="brand">HP CLIMATE<span>DIGITAL TWIN</span></div>
+  <nav class="nav"><a href="dashboard.html" class="">Dashboard</a><a href="map-heat.html" class="">Map</a><a href="admin-entry.html" class="">Admin Entry</a><a href="volunteer-hub.html" class="">Volunteer</a><a href="verification-queue.html" class="">Verify</a><a href="survey-upload.html" class="">Survey</a><a href="vulnerability-index.html" class="">Vulnerability</a><a href="prediction.html" class="">Prediction</a><a href="reports.html" class="">Reports</a><a href="metadata.html" class="active">Metadata</a><a href="audit-log.html" class="">Settings</a></nav>
+</aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="titles"><h1>File-set and upload registry</h1><p>Where CSV, photos, maps, reports and evidence are stored</p></div>
+      <div class="controls">
+        <div class="district-select">Himachal Pradesh</div>
+        <span class="role-badge role-admin">Admin</span>
+        <span class="topdate">12 Jun 2026</span>
+      </div>
+    </header>
+    <main class="content">
+<h2 style="font-size:1.2rem;color:var(--ink-strong);margin-bottom:14px">Project file-set</h2>
+<table class="data">
+<tr><th>Folder</th><th>Purpose</th><th>Used by</th><th>Formats</th></tr>
+<tr><td>/raw/volunteer/</td><td>Volunteer uploads</td><td>Pending evidence</td><td class="dim">Photo/video/CSV</td></tr>
+<tr><td>/raw/admin/</td><td>Admin source files</td><td>Official entry evidence</td><td class="dim">PDF/XLSX/CSV</td></tr>
+<tr><td>/processed/verified/</td><td>Final cleaned data</td><td>Dashboard backend</td><td class="dim">CSV/Parquet</td></tr>
+<tr><td>/gis/boundaries/</td><td>District/block/village layers</td><td>Maps</td><td class="dim">GeoJSON/Shapefile</td></tr>
+<tr><td>/survey/questionnaire/</td><td>Questionnaire CSV</td><td>Survey indicators</td><td class="dim">CSV/XLSX</td></tr>
+<tr><td>/exports/reports/</td><td>Downloaded reports</td><td>PDF/Excel exports</td><td class="dim">PDF/XLSX</td></tr>
+</table>
+<div class="card mt"><p class="note">Every uploaded evidence file receives a File ID and is connected to a
+Record ID. This prevents broken links and makes the audit trail strong.</p></div>
+</main>
+    <div class="footerbar"><span>Visual system specification - all pages are image mockups</span><span>Page 34</span></div>
+  </div>
+</div>
+</body>
+</html>

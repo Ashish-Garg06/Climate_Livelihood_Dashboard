@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Audit log - HP Climate Digital Twin</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+  <div class="brand">HP CLIMATE<span>DIGITAL TWIN</span></div>
+  <nav class="nav"><a href="dashboard.html" class="">Dashboard</a><a href="map-heat.html" class="">Map</a><a href="admin-entry.html" class="">Admin Entry</a><a href="volunteer-hub.html" class="">Volunteer</a><a href="verification-queue.html" class="">Verify</a><a href="survey-upload.html" class="">Survey</a><a href="vulnerability-index.html" class="">Vulnerability</a><a href="prediction.html" class="">Prediction</a><a href="reports.html" class="">Reports</a><a href="metadata.html" class="">Metadata</a><a href="audit-log.html" class="active">Settings</a></nav>
+</aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="titles"><h1>Audit log</h1><p>Tracks every submission, edit, verification and override</p></div>
+      <div class="controls">
+        <div class="district-select">Himachal Pradesh</div>
+        <span class="role-badge role-admin">Admin</span>
+        <span class="topdate">12 Jun 2026</span>
+      </div>
+    </header>
+    <main class="content">
+<h2 style="font-size:1.2rem;color:var(--ink-strong);margin-bottom:14px">Audit trail</h2>
+<table class="data">
+<tr><th>Timestamp</th><th>User</th><th>Action</th><th>Record/Dataset</th><th>Result</th></tr>
+<tr><td>2026-06-12 10:02</td><td>Volunteer MND-04</td><td>Submit</td><td>Road closure</td><td class="dim">Pending</td></tr>
+<tr><td>2026-06-12 10:20</td><td>Verifier A</td><td>Approve</td><td>Road closure</td><td class="dim">Verified</td></tr>
+<tr><td>2026-06-12 10:31</td><td>Admin</td><td>Override</td><td>Rainfall value</td><td class="dim">Official</td></tr>
+<tr><td>2026-06-12 10:45</td><td>Volunteer KLU-02</td><td>Correction</td><td>Market price</td><td class="dim">Resubmitted</td></tr>
+<tr><td>2026-06-12 11:00</td><td>Admin</td><td>Export</td><td>Mandi factsheet</td><td class="dim">Completed</td></tr>
+</table>
+<div class="card mt"><p class="note">Audit log is essential because admin overrides volunteer data. The
+old record remains stored, but dashboard reads the final authoritative record.</p></div>
+</main>
+    <div class="footerbar"><span>Visual system specification - all pages are image mockups</span><span>Page 41</span></div>
+  </div>
+</div>
+</body>
+</html>

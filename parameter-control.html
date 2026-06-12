@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parameter control panel - HP Climate Digital Twin</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+  <div class="brand">HP CLIMATE<span>DIGITAL TWIN</span></div>
+  <nav class="nav"><a href="dashboard.html" class="">Dashboard</a><a href="map-heat.html" class="">Map</a><a href="admin-entry.html" class="">Admin Entry</a><a href="volunteer-hub.html" class="">Volunteer</a><a href="verification-queue.html" class="">Verify</a><a href="survey-upload.html" class="">Survey</a><a href="vulnerability-index.html" class="active">Vulnerability</a><a href="prediction.html" class="">Prediction</a><a href="reports.html" class="">Reports</a><a href="metadata.html" class="">Metadata</a><a href="audit-log.html" class="">Settings</a></nav>
+</aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="titles"><h1>Parameter control panel</h1><p>Change weights; predicted vulnerability updates immediately</p></div>
+      <div class="controls">
+        <div class="district-select">Mandi</div>
+        <span class="role-badge role-admin">Admin</span>
+        <span class="topdate">12 Jun 2026</span>
+      </div>
+    </header>
+    <main class="content">
+<div class="grid cols-2">
+ <div class="card"><h2 class="lg">Editable weights</h2><div class="field" style="margin-bottom:14px"><label>Hazard weight *</label><input placeholder="0.25"></div><div class="field" style="margin-bottom:14px"><label>Infrastructure weight *</label><input placeholder="0.20"></div><div class="field" style="margin-bottom:14px"><label>Livelihood weight *</label><input placeholder="0.20"></div><div class="field" style="margin-bottom:14px"><label>Market weight *</label><input placeholder="0.10"></div><div class="field" style="margin-bottom:14px"><label>Survey stress weight *</label><input placeholder="0.15"></div><div class="field" style="margin-bottom:14px"><label>Support gap weight *</label><input placeholder="0.10"></div><div class="field" style="margin-bottom:14px"><label>Road closure multiplier *</label><input placeholder="1.20"></div><div class="field" style="margin-bottom:14px"><label>Rainfall threshold mm *</label><input placeholder="80"></div><div class="field" style="margin-bottom:14px"><label>Price gap threshold % *</label><input placeholder="30"></div></div>
+ <div>
+  <div class="card"><h2 class="lg">Predicted result</h2>
+   <div class="grid cols-2">
+    <div class="kpi acc-orange"><h3>Current index</h3><div class="val">76.0</div><div class="sub">Before parameter change</div></div>
+    <div class="kpi acc-red"><h3>Predicted index</h3><div class="val">82.6</div><div class="sub">After parameter change</div></div>
+   </div>
+   <div class="card mt" style="box-shadow:none;border:1px solid var(--line)"><h2>Index change preview</h2>
+    <div class="bars purple" style="height:170px"><div class="bar"><b>76</b><i style="height:91%"></i><span>Current</span></div><div class="bar"><b>83</b><i style="height:100%"></i><span>Predicted</span></div></div></div>
+  </div>
+  <div class="card mt"><p class="note">This is not simulation. It is a sensitivity/prediction control:
+  changing weight or threshold recalculates index and predicted dashboard values from existing verified
+  data.</p></div>
+ </div>
+</div></main>
+    <div class="footerbar"><span>Visual system specification - all pages are image mockups</span><span>Page 38</span></div>
+  </div>
+</div>
+</body>
+</html>

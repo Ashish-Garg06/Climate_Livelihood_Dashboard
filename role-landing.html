@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Role landing - HP Climate Digital Twin</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+  <div class="brand">HP CLIMATE<span>DIGITAL TWIN</span></div>
+  <nav class="nav"><a href="dashboard.html" class="active">Dashboard</a><a href="map-heat.html" class="">Map</a><a href="admin-entry.html" class="">Admin Entry</a><a href="volunteer-hub.html" class="">Volunteer</a><a href="verification-queue.html" class="">Verify</a><a href="survey-upload.html" class="">Survey</a><a href="vulnerability-index.html" class="">Vulnerability</a><a href="prediction.html" class="">Prediction</a><a href="reports.html" class="">Reports</a><a href="metadata.html" class="">Metadata</a><a href="audit-log.html" class="">Settings</a></nav>
+</aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="titles"><h1>Role landing</h1><p>Shown after login; actions depend on role</p></div>
+      <div class="controls">
+        <div class="district-select">Himachal Pradesh</div>
+        <span class="role-badge role-admin">Admin</span>
+        <span class="topdate">12 Jun 2026</span>
+      </div>
+    </header>
+    <main class="content">
+<div class="grid cols-2">
+ <div class="role-card" style="--c:#2563eb"><span class="pill blue">Admin</span>
+   <p>Full data entry, verification, override, reports</p>
+   <a class="btn" href="dashboard.html">Open</a></div>
+ <div class="role-card" style="--c:#16a34a"><span class="pill green">District Volunteer</span>
+   <p>Submit daily data, upload evidence, view own status</p>
+   <a class="btn green" href="volunteer-hub.html">Open</a></div>
+ <div class="role-card" style="--c:#f97316"><span class="pill orange">Verifier</span>
+   <p>Review, approve, reject, request correction</p>
+   <a class="btn orange" href="verification-queue.html">Open</a></div>
+ <div class="role-card" style="--c:#7c3aed"><span class="pill purple">Viewer/Public</span>
+   <p>Read-only district dashboard and public maps</p>
+   <a class="btn purple" href="public-dashboard.html">Open</a></div>
+</div>
+<div class="card mt"><p class="note">Every page checks role permissions. Volunteer data cannot update
+dashboard until verified. Admin data can bypass verification when marked as official or can override
+verified volunteer records through the Override page.</p></div>
+</main>
+    <div class="footerbar"><span>Visual system specification - all pages are image mockups</span><span>Page 5</span></div>
+  </div>
+</div>
+</body>
+</html>

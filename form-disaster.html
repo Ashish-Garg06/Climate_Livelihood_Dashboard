@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin form - Disaster event - HP Climate Digital Twin</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+  <div class="brand">HP CLIMATE<span>DIGITAL TWIN</span></div>
+  <nav class="nav"><a href="dashboard.html" class="">Dashboard</a><a href="map-heat.html" class="">Map</a><a href="admin-entry.html" class="active">Admin Entry</a><a href="volunteer-hub.html" class="">Volunteer</a><a href="verification-queue.html" class="">Verify</a><a href="survey-upload.html" class="">Survey</a><a href="vulnerability-index.html" class="">Vulnerability</a><a href="prediction.html" class="">Prediction</a><a href="reports.html" class="">Reports</a><a href="metadata.html" class="">Metadata</a><a href="audit-log.html" class="">Settings</a></nav>
+</aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="titles"><h1>Admin form - Disaster event</h1><p>Hazard event entry; feeds disaster map and vulnerability score</p></div>
+      <div class="controls">
+        <div class="district-select">Himachal Pradesh</div>
+        <span class="role-badge role-admin">Admin</span>
+        <span class="topdate">12 Jun 2026</span>
+      </div>
+    </header>
+    <main class="content"><div class="grid" style="grid-template-columns:1.55fr 1fr">
+ <div class="card"><h2 class="lg">Form fields</h2>
+   <div class="form-grid"><div class="field"><label>District *</label><input type="text" placeholder="Kinnaur"></div><div class="field"><label>Block *</label><input type="text" placeholder="Nichar"></div><div class="field"><label>Village/location *</label><input type="text" placeholder="Example village"></div><div class="field"><label>Event type *</label><input type="text" placeholder="Cloudburst"></div><div class="field"><label>Event date/time *</label><input type="text" placeholder="12-06-2026 16:20"></div><div class="field"><label>Casualties/injuries</label><input type="text" placeholder="0 / 2"></div><div class="field"><label>Damage type *</label><input type="text" placeholder="Road, crop, water"></div><div class="field"><label>Severity *</label><input type="text" placeholder="High"></div><div class="field"><label>Estimated loss Rs</label><input type="text" placeholder="500000"></div><div class="field"><label>Evidence</label><input type="text" placeholder="Photo / report"></div></div>
+ </div>
+ <div class="card form-side"><h2 class="lg">Validation and save</h2>
+   <div class="checks">
+<label><input type="checkbox" checked> District must match user role</label>
+<label><input type="checkbox" checked> Date cannot be future</label>
+<label><input type="checkbox" checked> GPS required for map layers</label>
+<label><input type="checkbox"> Evidence recommended</label>
+<label><input type="checkbox"> Pending if volunteer</label>
+<label><input type="checkbox"> Official if admin</label>
+</div>
+   <h3>Submission status</h3>
+   <div class="pills"><span class="pill blue">Admin official</span>
+   <span class="pill teal">Map-linked</span></div>
+   <div class="form-actions">
+     <button class="btn gray">Save draft</button>
+     <button class="btn ">Submit</button>
+   </div>
+   <p class="form-note">Disaster events create map markers and increase hazard exposure score by event type and severity.</p>
+ </div>
+</div></main>
+    <div class="footerbar"><span>Visual system specification - all pages are image mockups</span><span>Page 18</span></div>
+  </div>
+</div>
+</body>
+</html>

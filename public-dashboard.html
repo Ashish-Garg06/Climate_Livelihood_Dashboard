@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Public dashboard - HP Climate Digital Twin</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+  <div class="brand">HP CLIMATE<span>DIGITAL TWIN</span></div>
+  <nav class="nav"><a href="dashboard.html" class="active">Dashboard</a><a href="map-heat.html" class="">Map</a><a href="admin-entry.html" class="">Admin Entry</a><a href="volunteer-hub.html" class="">Volunteer</a><a href="verification-queue.html" class="">Verify</a><a href="survey-upload.html" class="">Survey</a><a href="vulnerability-index.html" class="">Vulnerability</a><a href="prediction.html" class="">Prediction</a><a href="reports.html" class="">Reports</a><a href="metadata.html" class="">Metadata</a><a href="audit-log.html" class="">Settings</a></nav>
+</aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="titles"><h1>Public dashboard</h1><p>Read-only simplified view for citizens and stakeholders</p></div>
+      <div class="controls">
+        <div class="district-select">Himachal Pradesh</div>
+        <span class="role-badge role-viewer">Viewer</span>
+        <span class="topdate">12 Jun 2026</span>
+      </div>
+    </header>
+    <main class="content">
+<div class="grid cols-3">
+ <div class="kpi acc-blue"><h3>Today status</h3><div class="val" style="font-size:1.9rem">Moderate-High</div>
+   <div class="sub">State level climate-livelihood risk</div></div>
+ <div class="kpi acc-orange"><h3>Open alerts</h3><div class="val">12</div>
+   <div class="sub">Road/weather/market advisories</div></div>
+ <div class="kpi acc-green"><h3>Updated</h3><div class="val">10:30 AM</div>
+   <div class="sub">Only verified data is displayed</div></div>
+</div>
+<div class="grid mt" style="grid-template-columns:1.4fr 1fr">
+ <div class="card map-card"><h2>Map layer: vulnerability</h2><div style="position:relative">
+<svg viewBox="0 0 1050 640" xmlns="http://www.w3.org/2000/svg">
+ <polygon points="300,108 600,75 935,210 960,420 905,520 700,572 430,600 240,545 120,430 92,300 165,180" fill="#e3ecf8" stroke="#c7d6ea" stroke-width="2"/>
+ <circle cx="480" cy="150" r="42" fill="#ef8113" stroke="#fff" stroke-width="2.5"/><text x="486" y="154" font-size="15" font-weight="700" fill="#13314e">Lahaul & Spiti</text><circle cx="225" cy="225" r="33" fill="#ef8113" stroke="#fff" stroke-width="2.5"/><text x="231" y="229" font-size="15" font-weight="700" fill="#13314e">Chamba</text><circle cx="520" cy="268" r="32" fill="#ef8113" stroke="#fff" stroke-width="2.5"/><text x="526" y="272" font-size="15" font-weight="700" fill="#13314e">Kullu</text><circle cx="335" cy="308" r="32" fill="#e6b80f" stroke="#fff" stroke-width="2.5"/><text x="341" y="312" font-size="15" font-weight="700" fill="#13314e">Kangra</text><circle cx="845" cy="255" r="40" fill="#e2531c" stroke="#fff" stroke-width="2.5"/><text x="851" y="259" font-size="15" font-weight="700" fill="#13314e">Kinnaur</text><circle cx="565" cy="358" r="33" fill="#e2531c" stroke="#fff" stroke-width="2.5"/><text x="571" y="362" font-size="15" font-weight="700" fill="#13314e">Mandi</text><circle cx="715" cy="362" r="33" fill="#ef8113" stroke="#fff" stroke-width="2.5"/><text x="721" y="366" font-size="15" font-weight="700" fill="#13314e">Shimla</text><circle cx="478" cy="422" r="31" fill="#b3a312" stroke="#fff" stroke-width="2.5"/><text x="484" y="426" font-size="15" font-weight="700" fill="#13314e">Hamirpur</text><circle cx="568" cy="438" r="31" fill="#e6b80f" stroke="#fff" stroke-width="2.5"/><text x="574" y="442" font-size="15" font-weight="700" fill="#13314e">Bilaspur</text><circle cx="330" cy="458" r="31" fill="#e6b80f" stroke="#fff" stroke-width="2.5"/><text x="336" y="462" font-size="15" font-weight="700" fill="#13314e">Una</text><circle cx="692" cy="458" r="31" fill="#e6b80f" stroke="#fff" stroke-width="2.5"/><text x="698" y="462" font-size="15" font-weight="700" fill="#13314e">Solan</text><circle cx="862" cy="468" r="31" fill="#ef8113" stroke="#fff" stroke-width="2.5"/><text x="868" y="472" font-size="15" font-weight="700" fill="#13314e">Sirmaur</text>
+</svg>
+<div style="position:absolute;top:6%;right:2%;background:#f6f9fc;border:1px solid #e3eaf3;border-radius:12px;padding:14px 20px;box-shadow:var(--shadow)" class="legend"><b style="color:#0e2a44">Legend</b><div class="row"><span class="dot" style="background:#5aa823"></span>Low</div><div class="row"><span class="dot" style="background:#e6b80f"></span>Medium</div><div class="row"><span class="dot" style="background:#ef8113"></span>High</div></div>
+</div></div>
+ <div>
+  <h2 style="font-size:1.2rem;color:var(--ink-strong);margin:4px 0 14px">Public advisories</h2>
+  <table class="data"><tr><th>District</th><th>Risk</th><th>Advice</th></tr>
+   <tr><td>Mandi</td><td>High</td><td class="dim">Avoid risky roads</td></tr>
+   <tr><td>Kullu</td><td>High</td><td class="dim">Tourism advisory</td></tr>
+   <tr><td>Shimla</td><td>Medium</td><td class="dim">Rain warning</td></tr>
+   <tr><td>Una</td><td>Medium</td><td class="dim">Heat advisory</td></tr>
+  </table>
+ </div>
+</div></main>
+    <div class="footerbar"><span>Visual system specification - all pages are image mockups</span><span>Page 8</span></div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verification queue - HP Climate Digital Twin</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+  <div class="brand">HP CLIMATE<span>DIGITAL TWIN</span></div>
+  <nav class="nav"><a href="dashboard.html" class="">Dashboard</a><a href="map-heat.html" class="">Map</a><a href="admin-entry.html" class="">Admin Entry</a><a href="volunteer-hub.html" class="">Volunteer</a><a href="verification-queue.html" class="active">Verify</a><a href="survey-upload.html" class="">Survey</a><a href="vulnerability-index.html" class="">Vulnerability</a><a href="prediction.html" class="">Prediction</a><a href="reports.html" class="">Reports</a><a href="metadata.html" class="">Metadata</a><a href="audit-log.html" class="">Settings</a></nav>
+</aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="titles"><h1>Verification queue</h1><p>Verifier/admin reviews pending volunteer data before dashboard update</p></div>
+      <div class="controls">
+        <div class="district-select">Himachal Pradesh</div>
+        <span class="role-badge role-admin">Admin</span>
+        <span class="topdate">12 Jun 2026</span>
+      </div>
+    </header>
+    <main class="content">
+<div class="grid cols-4"><div class="kpi acc-orange"><h3>Pending</h3><div class="val">47</div><div class="sub">Need review</div></div><div class="kpi acc-red"><h3>Urgent</h3><div class="val">8</div><div class="sub">Marked by volunteer</div></div><div class="kpi acc-green"><h3>Approved today</h3><div class="val">31</div><div class="sub">Moved to final data</div></div><div class="kpi acc-purple"><h3>Rejected</h3><div class="val">5</div><div class="sub">Correction required</div></div></div>
+<div class="mt"><h2 style="font-size:1.2rem;color:var(--ink-strong);margin-bottom:14px">Pending submissions</h2>
+<table class="data">
+<tr><th>Submission ID</th><th>District</th><th>Category</th><th>Severity</th><th>Evidence</th><th>Action</th></tr>
+<tr><td>SUB-MND-042</td><td>Mandi</td><td>Road closure</td><td>High</td><td>Photo</td><td class="dim"><a href="review-detail.html" style="color:#2563eb">Review</a></td></tr>
+<tr><td>SUB-KLU-028</td><td>Kullu</td><td>Rainfall</td><td>Medium</td><td>No</td><td class="dim"><a href="review-detail.html" style="color:#2563eb">Review</a></td></tr>
+<tr><td>SUB-SML-019</td><td>Shimla</td><td>Tourism</td><td>Medium</td><td>Yes</td><td class="dim"><a href="review-detail.html" style="color:#2563eb">Review</a></td></tr>
+<tr><td>SUB-KNR-014</td><td>Kinnaur</td><td>Cloudburst</td><td>High</td><td>Video</td><td class="dim"><a href="review-detail.html" style="color:#2563eb">Review</a></td></tr>
+<tr><td>SUB-UNA-011</td><td>Una</td><td>Heat</td><td>Low</td><td>No</td><td class="dim"><a href="review-detail.html" style="color:#2563eb">Review</a></td></tr>
+</table></div>
+<div class="card mt"><p class="note">Verifier actions: approve, reject, request correction, merge with
+existing, mark duplicate, escalate to admin, or convert to official after source confirmation.</p></div>
+</main>
+    <div class="footerbar"><span>Visual system specification - all pages are image mockups</span><span>Page 29</span></div>
+  </div>
+</div>
+</body>
+</html>

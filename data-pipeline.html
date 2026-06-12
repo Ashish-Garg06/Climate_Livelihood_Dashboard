@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How data changes reflect in maps - HP Climate Digital Twin</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+  <div class="brand">HP CLIMATE<span>DIGITAL TWIN</span></div>
+  <nav class="nav"><a href="dashboard.html" class="">Dashboard</a><a href="map-heat.html" class="active">Map</a><a href="admin-entry.html" class="">Admin Entry</a><a href="volunteer-hub.html" class="">Volunteer</a><a href="verification-queue.html" class="">Verify</a><a href="survey-upload.html" class="">Survey</a><a href="vulnerability-index.html" class="">Vulnerability</a><a href="prediction.html" class="">Prediction</a><a href="reports.html" class="">Reports</a><a href="metadata.html" class="">Metadata</a><a href="audit-log.html" class="">Settings</a></nav>
+</aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="titles"><h1>How data changes reflect in maps</h1><p>Live update logic from form submission to map layer</p></div>
+      <div class="controls">
+        <div class="district-select">Himachal Pradesh</div>
+        <span class="role-badge role-admin">Admin</span>
+        <span class="topdate">12 Jun 2026</span>
+      </div>
+    </header>
+    <main class="content">
+<div class="card">
+ <div class="flow" style="margin-bottom:30px">
+  <div class="fbox">1. Data entry<small>Admin/volunteer form</small></div>
+  <div class="fbox">2. Validation<small>Required fields, GPS, district code</small></div>
+  <div class="fbox">3. Verification<small>Approve/reject/override</small></div>
+  <div class="fbox">4. Final verified<small>Single source of truth</small></div>
+ </div>
+ <div class="flow">
+  <div class="fbox green">5. Aggregation<small>District and state summaries</small></div>
+  <div class="fbox green">6. Map update<small>Layer color/marker changes</small></div>
+  <div class="fbox green">7. Dashboard update<small>KPIs, charts, vulnerability</small></div>
+ </div>
+</div>
+<div class="card mt"><p class="note">Map-only layers read from final verified tables. If a rainfall value
+changes, the rainfall layer and vulnerability score recalculate. If a road opens, the roadblock marker
+changes status or disappears after date filter refresh.</p></div>
+</main>
+    <div class="footerbar"><span>Visual system specification - all pages are image mockups</span><span>Page 42</span></div>
+  </div>
+</div>
+</body>
+</html>

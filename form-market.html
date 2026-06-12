@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin form - Market price - HP Climate Digital Twin</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+  <div class="brand">HP CLIMATE<span>DIGITAL TWIN</span></div>
+  <nav class="nav"><a href="dashboard.html" class="">Dashboard</a><a href="map-heat.html" class="">Map</a><a href="admin-entry.html" class="active">Admin Entry</a><a href="volunteer-hub.html" class="">Volunteer</a><a href="verification-queue.html" class="">Verify</a><a href="survey-upload.html" class="">Survey</a><a href="vulnerability-index.html" class="">Vulnerability</a><a href="prediction.html" class="">Prediction</a><a href="reports.html" class="">Reports</a><a href="metadata.html" class="">Metadata</a><a href="audit-log.html" class="">Settings</a></nav>
+</aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="titles"><h1>Admin form - Market price</h1><p>Market sheet; feeds mandi-local price gap and price spike risk</p></div>
+      <div class="controls">
+        <div class="district-select">Himachal Pradesh</div>
+        <span class="role-badge role-admin">Admin</span>
+        <span class="topdate">12 Jun 2026</span>
+      </div>
+    </header>
+    <main class="content"><div class="grid" style="grid-template-columns:1.55fr 1fr">
+ <div class="card"><h2 class="lg">Form fields</h2>
+   <div class="form-grid"><div class="field"><label>District *</label><input type="text" placeholder="Kullu"></div><div class="field"><label>Market/locality *</label><input type="text" placeholder="Bhuntar"></div><div class="field"><label>Commodity *</label><input type="text" placeholder="Tomato"></div><div class="field"><label>Local shop Rs/kg *</label><input type="text" placeholder="80"></div><div class="field"><label>Mandi modal Rs/kg *</label><input type="text" placeholder="52"></div><div class="field"><label>Arrival qty qtl</label><input type="text" placeholder="35"></div><div class="field"><label>Transport cost Rs/qtl</label><input type="text" placeholder="300"></div><div class="field"><label>Stock-out days</label><input type="text" placeholder="1"></div><div class="field"><label>Price date *</label><input type="text" placeholder="12-06-2026"></div><div class="field"><label>Source *</label><input type="text" placeholder="Shop + Agmarknet"></div></div>
+ </div>
+ <div class="card form-side"><h2 class="lg">Validation and save</h2>
+   <div class="checks">
+<label><input type="checkbox" checked> District must match user role</label>
+<label><input type="checkbox" checked> Date cannot be future</label>
+<label><input type="checkbox" checked> GPS required for map layers</label>
+<label><input type="checkbox"> Evidence recommended</label>
+<label><input type="checkbox"> Pending if volunteer</label>
+<label><input type="checkbox"> Official if admin</label>
+</div>
+   <h3>Submission status</h3>
+   <div class="pills"><span class="pill blue">Admin official</span>
+   <span class="pill teal">Map-linked</span></div>
+   <div class="form-actions">
+     <button class="btn gray">Save draft</button>
+     <button class="btn ">Submit</button>
+   </div>
+   <p class="form-note">Price gap and stock-out days directly affect market sensitivity and price spike risk.</p>
+ </div>
+</div></main>
+    <div class="footerbar"><span>Visual system specification - all pages are image mockups</span><span>Page 19</span></div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>District and time filter behavior - HP Climate Digital Twin</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+  <div class="brand">HP CLIMATE<span>DIGITAL TWIN</span></div>
+  <nav class="nav"><a href="dashboard.html" class="active">Dashboard</a><a href="map-heat.html" class="">Map</a><a href="admin-entry.html" class="">Admin Entry</a><a href="volunteer-hub.html" class="">Volunteer</a><a href="verification-queue.html" class="">Verify</a><a href="survey-upload.html" class="">Survey</a><a href="vulnerability-index.html" class="">Vulnerability</a><a href="prediction.html" class="">Prediction</a><a href="reports.html" class="">Reports</a><a href="metadata.html" class="">Metadata</a><a href="audit-log.html" class="">Settings</a></nav>
+</aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="titles"><h1>District and time filter behavior</h1><p>Changing filters changes charts, KPI cards, tables and maps</p></div>
+      <div class="controls">
+        <div class="district-select">Himachal Pradesh</div>
+        <span class="role-badge role-admin">Admin</span>
+        <span class="topdate">12 Jun 2026</span>
+      </div>
+    </header>
+    <main class="content">
+<div class="card"><h2 class="lg">Global controls</h2>
+ <div class="grid cols-4">
+  <div class="field"><label>District selector</label><input placeholder="Himachal Pradesh / Any district"></div>
+  <div class="field"><label>Date range</label><input placeholder="Today / 7 days / month"></div>
+  <div class="field"><label>Layer selector</label><input placeholder="Map layer"></div>
+  <div class="field"><label>Source status</label><input placeholder="Verified only"></div>
+ </div>
+</div>
+<div class="card mt"><div class="flow">
+  <div class="fbox">KPI Cards</div><div class="fbox teal">Charts</div>
+  <div class="fbox green">Tables</div><div class="fbox red">Map Layers</div>
+</div></div>
+<div class="card mt"><p class="note">When user selects Mandi, all widgets use Mandi records. When user
+selects Himachal Pradesh, widgets aggregate all districts. Map layers also filter by
+district/date/status. Pending volunteer records are hidden unless Admin switches to Review Mode.</p>
+<div class="mt"><span class="fbox orange" style="display:inline-block">Admin Review Mode: show pending + verified</span></div></div>
+</main>
+    <div class="footerbar"><span>Visual system specification - all pages are image mockups</span><span>Page 9</span></div>
+  </div>
+</div>
+</body>
+</html>

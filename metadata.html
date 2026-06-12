@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Metadata manager - HP Climate Digital Twin</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+  <div class="brand">HP CLIMATE<span>DIGITAL TWIN</span></div>
+  <nav class="nav"><a href="dashboard.html" class="">Dashboard</a><a href="map-heat.html" class="">Map</a><a href="admin-entry.html" class="">Admin Entry</a><a href="volunteer-hub.html" class="">Volunteer</a><a href="verification-queue.html" class="">Verify</a><a href="survey-upload.html" class="">Survey</a><a href="vulnerability-index.html" class="">Vulnerability</a><a href="prediction.html" class="">Prediction</a><a href="reports.html" class="">Reports</a><a href="metadata.html" class="active">Metadata</a><a href="audit-log.html" class="">Settings</a></nav>
+</aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="titles"><h1>Metadata manager</h1><p>Dataset-level and record-level metadata required for research quality</p></div>
+      <div class="controls">
+        <div class="district-select">Himachal Pradesh</div>
+        <span class="role-badge role-admin">Admin</span>
+        <span class="topdate">12 Jun 2026</span>
+      </div>
+    </header>
+    <main class="content">
+<div class="card"><h2 class="lg" style="font-size:1.6rem">Metadata fields</h2>
+<div class="grid cols-2" style="gap:28px 60px"><div><b style="color:var(--ink-strong);font-size:1.05rem">Dataset ID</b><p style="color:#8b9bac;font-size:.9rem;margin-top:6px">weather_daily / road_status / survey_import</p></div><div><b style="color:var(--ink-strong);font-size:1.05rem">Record ID</b><p style="color:#8b9bac;font-size:.9rem;margin-top:6px">Unique non-changing ID</p></div><div><b style="color:var(--ink-strong);font-size:1.05rem">District/block/village code</b><p style="color:#8b9bac;font-size:.9rem;margin-top:6px">Standard location coding</p></div><div><b style="color:var(--ink-strong);font-size:1.05rem">GPS latitude/longitude</b><p style="color:#8b9bac;font-size:.9rem;margin-top:6px">Required for map layers</p></div><div><b style="color:var(--ink-strong);font-size:1.05rem">Date/time observed</b><p style="color:#8b9bac;font-size:.9rem;margin-top:6px">Temporal alignment</p></div><div><b style="color:var(--ink-strong);font-size:1.05rem">Submitted by</b><p style="color:#8b9bac;font-size:.9rem;margin-top:6px">Admin/volunteer/user ID</p></div><div><b style="color:var(--ink-strong);font-size:1.05rem">Verification status</b><p style="color:#8b9bac;font-size:.9rem;margin-top:6px">Pending/Approved/Rejected/Override</p></div><div><b style="color:var(--ink-strong);font-size:1.05rem">Source type</b><p style="color:#8b9bac;font-size:.9rem;margin-top:6px">Official/local observation/survey/news</p></div><div><b style="color:var(--ink-strong);font-size:1.05rem">Evidence link</b><p style="color:#8b9bac;font-size:.9rem;margin-top:6px">Photo, PDF, CSV, URL, office note</p></div><div><b style="color:var(--ink-strong);font-size:1.05rem">Update timestamp</b><p style="color:#8b9bac;font-size:.9rem;margin-top:6px">For audit and reproducibility</p></div></div>
+<p class="note mt">Metadata is mandatory because the same district may have multiple events on the same
+date. It also allows reproducibility in academic analysis and protects the dashboard from unverifiable
+entries.</p></div></main>
+    <div class="footerbar"><span>Visual system specification - all pages are image mockups</span><span>Page 33</span></div>
+  </div>
+</div>
+</body>
+</html>
